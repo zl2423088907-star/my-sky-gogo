@@ -1,1 +1,1 @@
-{"versionCode": 8, "versionName": "1.7", "notes": "加固版：正式签名v1+v2+v3、代码混淆、防篡改签名校验。注意：签名已换，安装前请先卸载旧版，API设置需重新填写。"}
+{"versionCode": 9, "versionName": "1.8", "notes": "API设置增加获取模型：填地址和密钥后点获取模型，选模型自动填入。"}
