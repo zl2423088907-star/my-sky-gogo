@@ -1,1 +1,1 @@
-{"versionCode": 10, "versionName": "1.9", "notes": "更新提示自动关闭倒计时改为15秒。"}
+{"versionCode": 11, "versionName": "2.0", "notes": "码前码后自动解析：123图抓到后自动推算，开奖后自动开码后解析并存教训学习。自动解析每期花两次API额度。"}
